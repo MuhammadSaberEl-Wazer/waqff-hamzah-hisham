@@ -1,0 +1,315 @@
+/* ══════════════════════════════════════════════
+   الصفحة
+   ══════════════════════════════════════════════ */
+.page {
+  background: #fff;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+/* ══════════════════════════════════════════════
+   الرأس
+   ══════════════════════════════════════════════ */
+.ph {
+  text-align: center;
+  padding: 28px 20px 20px;
+  border-bottom: 2px solid #e8f5e9;
+}
+
+.ph h1 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #1b5e20;
+  margin-bottom: 5px;
+}
+
+.ph p {
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.87rem;
+  color: #4e4e4e;
+  font-weight: 500;
+}
+
+/* ══════════════════════════════════════════════
+   حاوية الشجرة
+   ══════════════════════════════════════════════ */
+.tcont {
+  position: relative;
+  width: 100%;
+  padding: 36px 16px 72px;
+  box-sizing: border-box;
+  overflow: hidden;
+  touch-action: none;           /* نمنع السلوك الافتراضي للمس */
+  user-select: none;
+}
+
+/* ══════════════════════════════════════════════
+   بنية الشجرة
+   ══════════════════════════════════════════════ */
+
+/* عمود: عقدة فوق + أبناء تحت */
+.tcol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* صف الأبناء */
+.tch {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  padding-top: 42px;   /* مساحة للخطوط الرابطة */
+  flex-wrap: nowrap;
+}
+
+/* ══════════════════════════════════════════════
+   العقد
+   ══════════════════════════════════════════════ */
+.nd {
+  padding: 7px 14px;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  min-width: 100px;
+  max-width: 190px;
+  white-space: pre-line;
+  line-height: 1.5;
+  user-select: none;
+}
+
+.nd-lbl {
+  font-size: 0.79rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.nd-note {
+  font-size: 0.67rem;
+  font-weight: 500;
+  opacity: 0.72;
+  margin-top: 2px;
+}
+
+.nd-ex {
+  font-size: 0.65rem;
+  font-weight: 500;
+  margin-top: 4px;
+  opacity: 0.78;
+  font-style: italic;
+}
+
+.nd-soon {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 1px 9px;
+  border-radius: 20px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  background: #ff7043;
+  color: #fff;
+  font-style: normal;
+}
+
+/* ── تفريع (أخضر) ── */
+.nd-branch {
+  background: #d4edda;
+  border: 1.8px solid #5cb85c;
+  color: #155724;
+}
+
+/* الجذر: أخضر أغمق قليلاً */
+.tcol:first-child > .nd-branch {
+  background: #b8dfc0;
+  border-color: #3d9140;
+  font-size: 0.9rem;
+}
+
+/* ── حكم (وردي) ── */
+.nd-hukm {
+  background: #fce4ec;
+  border: 1.8px solid #f48fb1;
+  color: #880e4f;
+}
+
+/* ── رسمي (رمادي منقط) ── */
+.nd-rasmi {
+  background: #f9f9f9;
+  border: 2px dashed #bdbdbd;
+  color: #9e9e9e;
+  min-width: 110px;
+}
+
+/* ── شارة التفصيل ── */
+.nd-badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  background: #fff3e0;
+  color: #e65100;
+  border: 1px solid #ffb74d;
+  line-height: 1.5;
+}
+
+/* ══════════════════════════════════════════════
+   شريط التحديث
+   ══════════════════════════════════════════════ */
+.update-banner {
+  background: #fff8e1;
+  color: #f57f17;
+  text-align: center;
+  padding: 8px 16px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-bottom: 2px solid #ffe082;
+  direction: rtl;
+}
+
+/* ══════════════════════════════════════════════
+   التذييل
+   ══════════════════════════════════════════════ */
+.pf {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: #fff;
+  text-align: center;
+  padding: 12px 16px;
+  border-top: 2px solid #e8f5e9;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+}
+
+.pf-credit {
+  font-size: 0.85rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.pf-super {
+  font-size: 0.78rem;
+  color: #666;
+}
+
+/* ══════════════════════════════════════════════
+   زر الطباعة
+   ══════════════════════════════════════════════ */
+.print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  padding: 7px 22px;
+  border: 1.5px solid #1b5e20;
+  border-radius: 8px;
+  background: #e8f5e9;
+  color: #1b5e20;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.print-btn:hover {
+  background: #c8e6c9;
+  box-shadow: 0 2px 8px rgba(27,94,32,0.15);
+}
+
+.print-btn:active {
+  background: #a5d6a7;
+}
+
+/* ══════════════════════════════════════════════
+   عنوان وتذييل الطباعة (مخفيان على الشاشة)
+   ══════════════════════════════════════════════ */
+.print-header,
+.print-footer {
+  display: none;
+}
+
+.capturing .print-header {
+  display: block;
+  text-align: center;
+  padding: 8px 16px 4px;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+}
+
+.print-header-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1b5e20;
+  margin-bottom: 2px;
+}
+
+.print-header-sub {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #4e4e4e;
+}
+
+.capturing .print-footer {
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.78rem;
+  color: #555;
+  direction: rtl;
+  border-top: 1.5px solid #e8f5e9;
+}
+
+.capturing .tcont {
+  overflow: visible !important;
+  width: max-content !important;
+  min-width: 100%;
+}
+
+.capturing .tcont > div {
+  transform: none !important;
+}
+
+.capturing {
+  width: max-content !important;
+  min-width: 100%;
+  overflow: visible !important;
+}
+
+/* ══════════════════════════════════════════════
+   أنماط الطباعة
+   ══════════════════════════════════════════════ */
+@media print {
+  .print-btn,
+  .update-banner {
+    display: none !important;
+  }
+
+  .pf {
+    position: static;
+    box-shadow: none;
+  }
+
+  .tcont {
+    overflow: visible !important;
+    padding: 16px 0;
+  }
+
+  .page {
+    background: #fff;
+  }
+
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+}
