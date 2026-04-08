@@ -160,7 +160,7 @@ const TREE = {
 /* ═══════════════════════════════════════════════════════════════
    مكوّن العقدة
    ═══════════════════════════════════════════════════════════════ */
-function Node({ node, nrefs }) {
+function Node({ node, nrefs, depth = 0 }) {
   const attach = useCallback(
     (el) => { if (el) nrefs.current[node.id] = el; },
     [node.id, nrefs],
@@ -169,7 +169,7 @@ function Node({ node, nrefs }) {
   return (
     <div className="tcol">
       {/* صندوق العقدة */}
-      <div className={`nd nd-${node.type}`} ref={attach}>
+      <div className={`nd nd-${node.type} lvl-${depth}`} ref={attach}>
         <div className="nd-lbl">{node.label}</div>
         {node.note  && <div className="nd-note">{node.note}</div>}
         {node.ex    && <div className="nd-ex">◂ {node.ex}</div>}
@@ -181,7 +181,7 @@ function Node({ node, nrefs }) {
       {node.children?.length > 0 && (
         <div className="tch">
           {node.children.map((c) => (
-            <Node key={c.id} node={c} nrefs={nrefs} />
+            <Node key={c.id} node={c} nrefs={nrefs} depth={depth + 1} />
           ))}
         </div>
       )}
@@ -454,7 +454,7 @@ export default function App() {
 
             {/* العقد */}
             <div style={{ position: 'relative', zIndex: 1 }}>
-              <Node node={TREE} nrefs={nrefs} />
+              <Node node={TREE} nrefs={nrefs} depth={0} />
             </div>
           </div>
         </div>

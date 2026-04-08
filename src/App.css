@@ -12,21 +12,21 @@
    ══════════════════════════════════════════════ */
 .ph {
   text-align: center;
-  padding: 28px 20px 20px;
+  padding: 10px 20px 8px;
   border-bottom: 2px solid #e8f5e9;
 }
 
 .ph h1 {
   font-family: 'Cairo', sans-serif;
-  font-size: 1.7rem;
+  font-size: 1.2rem;
   font-weight: 800;
   color: #1b5e20;
-  margin-bottom: 5px;
+  margin-bottom: 2px;
 }
 
 .ph p {
   font-family: 'Cairo', sans-serif;
-  font-size: 0.87rem;
+  font-size: 0.78rem;
   color: #4e4e4e;
   font-weight: 500;
 }
@@ -115,18 +115,55 @@
   font-style: normal;
 }
 
-/* ── تفريع (أخضر) ── */
+/* ── تفريع: ألوان حسب المستوى ── */
 .nd-branch {
+  border-width: 1.8px;
+  border-style: solid;
+}
+
+/* المستوى 0 – جذر (أخضر داكن) */
+.nd-branch.lvl-0 {
+  background: #b8dfc0;
+  border-color: #3d9140;
+  color: #1b5e20;
+  font-size: 0.9rem;
+}
+
+/* المستوى 1 – (أخضر) */
+.nd-branch.lvl-1 {
   background: #d4edda;
-  border: 1.8px solid #5cb85c;
+  border-color: #5cb85c;
   color: #155724;
 }
 
-/* الجذر: أخضر أغمق قليلاً */
-.tcol:first-child > .nd-branch {
-  background: #b8dfc0;
-  border-color: #3d9140;
-  font-size: 0.9rem;
+/* المستوى 2 – (أزرق فاتح) */
+.nd-branch.lvl-2 {
+  background: #d6eaf8;
+  border-color: #5dade2;
+  color: #1a5276;
+}
+
+/* المستوى 3 – (بنفسجي فاتح) */
+.nd-branch.lvl-3 {
+  background: #e8daef;
+  border-color: #af7ac5;
+  color: #4a235a;
+}
+
+/* المستوى 4 – (برتقالي فاتح) */
+.nd-branch.lvl-4 {
+  background: #fdebd0;
+  border-color: #f0b27a;
+  color: #784212;
+}
+
+/* المستوى 5+ – (رمادي مزرق) */
+.nd-branch.lvl-5,
+.nd-branch.lvl-6,
+.nd-branch.lvl-7 {
+  background: #d5d8dc;
+  border-color: #85929e;
+  color: #2c3e50;
 }
 
 /* ── حكم (وردي) ── */
@@ -207,8 +244,8 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 14px;
-  padding: 7px 22px;
+  margin-top: 6px;
+  padding: 4px 18px;
   border: 1.5px solid #1b5e20;
   border-radius: 8px;
   background: #e8f5e9;
