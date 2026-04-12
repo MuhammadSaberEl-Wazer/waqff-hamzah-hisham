@@ -78,8 +78,44 @@ const TREE = {
           children: [
             {
               id: 'ws-a', type: 'branch', label: 'أ – ساكنة',
-              ex: 'اقرأ • يألمون • نبأ',
-              children: [],
+              children: [
+                {
+                  id: 'ws-a-h', type: 'hukm',
+                  label: 'الإبدال',
+                  ex: 'يؤمنون • المؤمنون • نبئ • اقرأ',
+                  children: [
+                    {
+                      id: 'ws-a-tnb', type: 'branch', label: 'تنبيهات',
+                      children: [
+                        {
+                          id: 'ws-a-t1', type: 'hukm',
+                          label: 'أنبئهم\nوجهان عند الوقف',
+                          ex: 'أنبيهُم • أنبيهِم',
+                          children: [],
+                        },
+                        {
+                          id: 'ws-a-t2', type: 'hukm',
+                          label: 'ورئيا\nوجهان',
+                          ex: 'إظهار • إدغام',
+                          children: [],
+                        },
+                        {
+                          id: 'ws-a-t3', type: 'hukm',
+                          label: 'تؤوي\nوجهان',
+                          ex: 'إظهار • إدغام',
+                          children: [],
+                        },
+                        {
+                          id: 'ws-a-t4', type: 'hukm',
+                          label: 'الرؤيا وما اشتق منها\nوجهان',
+                          ex: 'إظهار • إدغام',
+                          children: [],
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
             },
             {
               id: 'ws-b', type: 'branch', label: 'ب – متحركة\nوقبلها ساكن',
@@ -87,25 +123,77 @@ const TREE = {
                 {
                   id: 'ws-b1', type: 'branch', label: '١ – ساكن صحيح',
                   ex: 'قرآن • ظمئان • المرء • دفء',
-                  children: [],
+                  children: [
+                    {
+                      id: 'ws-b1-h', type: 'hukm',
+                      label: 'نقل حركة الهمزة\nمع حذف الهمزة',
+                      children: [
+                        {
+                          id: 'ws-b1-tnb', type: 'hukm',
+                          label: 'تنبيه: المتطرفة\nفيها الروم والإشمام',
+                          ex: 'المرء → المرّ / المرِ\nدفء → دفّ / دفُ / إشمام',
+                          children: [],
+                        },
+                      ],
+                    },
+                  ],
                 },
                 {
                   id: 'ws-b2', type: 'branch', label: '٢ – قبلها ألف',
-                  ex: 'الملائكة • السماء • يشاء',
-                  children: [],
+                  children: [
+                    {
+                      id: 'ws-b2a', type: 'branch', label: 'أ – وسط الكلمة',
+                      ex: 'الملائكة • يشاءون',
+                      children: [
+                        {
+                          id: 'ws-b2a-h', type: 'hukm',
+                          label: 'تسهيل الهمزة\nمع المد والقصر',
+                          children: [],
+                        },
+                      ],
+                    },
+                    {
+                      id: 'ws-b2b', type: 'branch', label: 'ب – متطرفة\n(آخر الكلمة)',
+                      children: [
+                        {
+                          id: 'ws-b2b1', type: 'hukm',
+                          label: 'مفتوحة:\nثلاثة الإبدال\n(قصر / توسط / إشباع)',
+                          ex: 'جاء • شاء • السماء',
+                          children: [],
+                        },
+                        {
+                          id: 'ws-b2b2', type: 'hukm',
+                          label: 'مكسورة أو مضمومة:\nخمسة القياس\n(٣ إبدال + تسهيل بروم\nمع إشباع وقصر)',
+                          children: [],
+                        },
+                      ],
+                    },
+                  ],
                 },
                 {
                   id: 'ws-b3', type: 'branch', label: '٣ – واو أو ياء',
                   children: [
                     {
-                      id: 'ws-b3a', type: 'branch', label: 'أ – زائدتان',
-                      ex: 'النسيء • قروء',
-                      children: [],
+                      id: 'ws-b3a', type: 'branch', label: 'أ – زائدتان\n(ليس في فعل)',
+                      children: [
+                        {
+                          id: 'ws-b3a-h', type: 'hukm',
+                          label: 'إبدال ثم إدغام\n+ وجه الروم',
+                          ex: 'قروء • خطيئة • هنيئًا\nمريئًا • النسيء • بريء',
+                          children: [],
+                        },
+                      ],
                     },
                     {
-                      id: 'ws-b3b', type: 'branch', label: 'ب – أصليتان',
-                      ex: 'سوء • شيء',
-                      children: [],
+                      id: 'ws-b3b', type: 'branch', label: 'ب – أصليتان\n(في أصل الكلمة)',
+                      children: [
+                        {
+                          id: 'ws-b3b-h', type: 'hukm',
+                          label: 'وجهان:\nنقل / إدغام',
+                          ex: 'شيء • شيئًا • سوء',
+                          children: [],
+                        },
+                      ],
                     },
                   ],
                 },
